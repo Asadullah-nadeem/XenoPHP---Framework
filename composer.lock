@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "67c5143a1e1fc8a964ccf69641d46e4a",
+    "content-hash": "ce8c95d574d74994951cca625743d738",
     "packages": [
         {
             "name": "brick/math",
@@ -6365,6 +6365,43 @@
                 }
             ],
             "time": "2024-11-24T11:45:37+00:00"
+        },
+        {
+            "name": "xenophp/xenophp-composer",
+            "version": "dev-main",
+            "dist": {
+                "type": "path",
+                "url": "../XenoPHP-Composer",
+                "reference": "8990932f0bf64f79be71fbdf8661181015c0eb3a"
+            },
+            "require": {
+                "laravel/framework": "^12.0",
+                "php": "^8.2",
+                "symfony/yaml": "^6.4",
+                "workerman/phpsocket.io": "^2.2"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Core\\": "./"
+                },
+                "files": [
+                    "Helpers/Common.php"
+                ]
+            },
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Asadullah Nadeem"
+                }
+            ],
+            "description": "Core framework for XenoPHP",
+            "transport-options": {
+                "symlink": true,
+                "relative": true
+            }
         }
     ],
     "packages-dev": [
@@ -8730,7 +8767,9 @@
     ],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": {},
+    "stability-flags": {
+        "xenophp/xenophp-composer": 20
+    },
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
