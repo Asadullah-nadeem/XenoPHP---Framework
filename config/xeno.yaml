@@ -1,0 +1,26 @@
+# XenoPHP Powerful Configuration
+# This file mimics Symfony's configuration style.
+
+app:
+  name: "XenoPHP Application"
+  power_mode: true
+
+security:
+  firewall:
+    enabled: true
+    rules:
+      - { path: ^/admin, roles: ROLE_ADMIN }
+
+  # New Powerful Security Features
+  honeypot:
+    enabled: true
+    field_name: "xeno_honey" # If this field is filled, request is blocked
+
+  headers:
+    hsts: "max-age=31536000; includeSubDomains"
+    csp: "default-src 'self' 'unsafe-inline' 'unsafe-eval' data:; connect-src 'self' ws:;"
+    x_frame: "SAMEORIGIN"
+
+optimization:
+  cache_driver: "file"
+  monitor: true
